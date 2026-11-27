@@ -1,0 +1,7 @@
+{
+  "name": "Headscale",
+  "short_name": "VPN",
+  "description": "Self-hosted Tailscale control server: your own private WireGuard mesh VPN",
+  "category": "Other",
+  "image": "https://raw.githubusercontent.com/two-workspaces/headscale/main/icon.svg"
+}
