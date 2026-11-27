@@ -3,5 +3,7 @@
   "short_name": "VPN",
   "description": "Self-hosted Tailscale control server: your own private WireGuard mesh VPN",
   "category": "Other",
-  "image": "https://raw.githubusercontent.com/two-workspaces/headscale/main/icon.svg"
+  "image": "https://raw.githubusercontent.com/two-workspaces/headscale/main/icon.svg",
+  "held_id": "a062ac77-bbdc-4f3b-bae1-bb96c7ab1600",
+  "held": "2026-11-27: not published; clients strand after a Headscale restart on Railway (see README). Rename held_id to id to publish."
 }
